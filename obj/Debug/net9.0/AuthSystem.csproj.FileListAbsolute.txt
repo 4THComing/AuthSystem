@@ -1,0 +1,14 @@
+C:\Users\zolan\AuthSystem\obj\Debug\net9.0\AuthSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zolan\AuthSystem\obj\Debug\net9.0\AuthSystem.AssemblyInfoInputs.cache
+C:\Users\zolan\AuthSystem\obj\Debug\net9.0\AuthSystem.AssemblyInfo.cs
+C:\Users\zolan\AuthSystem\obj\Debug\net9.0\AuthSystem.csproj.CoreCompileInputs.cache
+C:\Users\zolan\AuthSystem\bin\Debug\net9.0\AuthSystem.exe
+C:\Users\zolan\AuthSystem\bin\Debug\net9.0\AuthSystem.deps.json
+C:\Users\zolan\AuthSystem\bin\Debug\net9.0\AuthSystem.runtimeconfig.json
+C:\Users\zolan\AuthSystem\bin\Debug\net9.0\AuthSystem.dll
+C:\Users\zolan\AuthSystem\bin\Debug\net9.0\AuthSystem.pdb
+C:\Users\zolan\AuthSystem\obj\Debug\net9.0\AuthSystem.dll
+C:\Users\zolan\AuthSystem\obj\Debug\net9.0\refint\AuthSystem.dll
+C:\Users\zolan\AuthSystem\obj\Debug\net9.0\AuthSystem.pdb
+C:\Users\zolan\AuthSystem\obj\Debug\net9.0\AuthSystem.genruntimeconfig.cache
+C:\Users\zolan\AuthSystem\obj\Debug\net9.0\ref\AuthSystem.dll
